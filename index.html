@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXUS | Entertainment Hub</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="fav.svg" type="image/x-icon" />
+  </head>
+  <body>
+    <div class="background-grid"></div>
+
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <span class="logo-text">NEXUS</span>
+          <div class="logo-subtitle">Entertainment Hub</div>
+        </div>
+        <nav class="nav">
+          <button class="nav-btn active" data-category="all">ALL</button>
+          <button class="nav-btn" data-category="music">MUSIC</button>
+          <button class="nav-btn" data-category="art">ART</button>
+          <button class="nav-btn" data-category="gaming">GAMING</button>
+          <button class="nav-btn" data-category="writing">WRITING</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <div class="search-container">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="SEARCH PLATFORMS..."
+            class="search-input"
+          />
+          <div class="search-icon">⚡</div>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <!-- Music Category -->
+          <div class="category-section" data-category="music">
+            <h2 class="category-title">
+              <span class="category-icon">♪</span>
+              MUSIC
+            </h2>
+            <div class="links-grid">
+              <a href="https://spotify.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Spotify</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Stream millions of songs and podcasts
+                </p>
+              </a>
+              <a
+                href="https://soundcloud.com"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">SoundCloud</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Discover and share independent music
+                </p>
+              </a>
+              <a href="https://bandcamp.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Bandcamp</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Support artists directly</p>
+              </a>
+              <a
+                href="https://audiomack.com/"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">AudioMack</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Platform empowering artists and fans
+                </p>
+              </a>
+              <a
+                href="https://music.youtube.com"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">YouTube Music</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Music videos and official releases
+                </p>
+              </a>
+              <a
+                href="https://www.boomplay.com/"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">Boomplay</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Hottest and trending
+                </p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Art Category -->
+          <div class="category-section" data-category="art">
+            <h2 class="category-title">
+              <span class="category-icon">◆</span>
+              ART
+            </h2>
+            <div class="links-grid">
+              <a
+                href="https://artstation.com"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">ArtStation</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Professional digital art portfolio
+                </p>
+              </a>
+              <a
+                href="https://artsandculture.google.com/"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">Google Arts & Culture</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Arts and Culture for Everyone
+                </p>
+              </a>
+              <a
+                href="https://deviantart.com"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">DeviantArt</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">
+                  Creative community and art sharing
+                </p>
+              </a>
+              <a href="https://behance.net" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Behance</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Creative work showcase</p>
+              </a>
+              <a href="https://pinterest.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Pinterest</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Visual discovery and inspiration</p>
+              </a>
+              <a href="https://dribbble.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Dribbble</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Discover top designs</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Gaming Category -->
+          <div class="category-section" data-category="gaming">
+            <h2 class="category-title">
+              <span class="category-icon">▲</span>
+              GAMING
+            </h2>
+            <div class="links-grid">
+              <a
+                href="https://store.steampowered.com"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">Steam</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Ultimate gaming platform</p>
+              </a>
+              
+              <a href="https://itch.io" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">itch.io</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Independent games and creators</p>
+              </a>
+              
+              <a href="https://twitch.tv" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Twitch</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Live gaming streams</p>
+              </a>
+              
+              <a href="https://gamejolt.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Game Jolt</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Gaming community hub</p>
+              </a>
+              
+              <a href="https://airconsole.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">AirConsole</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Enjoy gaming with friends</p>
+              </a>
+              
+              <a href="https://www.emulatorgames.net/" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Emulator Games</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Experince pc games on mobile phones</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- Writing Category -->
+          <div class="category-section" data-category="writing">
+            <h2 class="category-title">
+              <span class="category-icon">■</span>
+              WRITING
+            </h2>
+            <div class="links-grid">
+              <a href="https://medium.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Medium</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Professional writing platform</p>
+              </a>
+              <a href="https://wattpad.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Wattpad</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Stories and creative writing</p>
+              </a>
+              <a
+                href="https://archiveofourown.org"
+                target="_blank"
+                class="link-card"
+              >
+                <div class="card-header">
+                  <span class="card-title">Archive of Our Own</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Fanfiction archive</p>
+              </a>
+              <a href="https://writing.com" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">Writing.com</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Writing community and tools</p>
+              </a>
+              <a href="https://fictionme.net/" target="_blank" class="link-card">
+                <div class="card-header">
+                  <span class="card-title">FictionMe</span>
+                  <span class="card-status">●</span>
+                </div>
+                <p class="card-description">Numerous genres of novels</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-text">NEXUS © 2025 | CONNECTING ENTERTAINMENT</p>
+        <p style="font-size:0.5rem">↑ ↑ ↓ ↓ ← → ← → B A</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
